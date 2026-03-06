@@ -1,0 +1,12 @@
+# Dependencias
+node_modules/
+
+# Entorno y variables secretas
+.env
+
+# Archivos de compilación de TypeScript (opcional pero recomendado)
+dist/
+build/
+
+# Logs
+npm-debug.log*
